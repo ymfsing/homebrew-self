@@ -3,9 +3,9 @@ cask "magpie-app" do
 
   # https://github.com/yetone/magpie-releases/blob/main/Casks/magpie-app.rb
 
-  version "0.1.1402"
-  sha256 arm:   "b6cc4687577176822d10648aee80aabeb01a8cdfca1d52ebf51831013d894288",
-         intel: "bd7a9df83f82b2fe5908a0fce51fe3bc5442a2c400e64ef438a3bdd78ea4aca3"
+  version "0.1.5899"
+  sha256 arm:   "f2dba6e37092ff2e3fde3f080b58bb1d2289de4f88b4f643889df4f153d5ff93",
+         intel: "b2a1e0b8ab7782748bf44d51437d354ea7e439bd329a7ebd0e5232e6651cbf2b"
 
   url "https://github.com/yetone/magpie-releases/releases/download/v#{version}/magpie-darwin-#{arch}.zip"
   name "magpie"

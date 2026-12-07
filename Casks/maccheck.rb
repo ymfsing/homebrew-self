@@ -1,6 +1,6 @@
 cask "maccheck" do
-  version "1.2"
-  sha256 "71b2df7bb0de6d508b79320fc944102fcfcf982dcd9744290b3ff50a232af6e8"
+  version "1.3"
+  sha256 "f8d7ab80567936827d7b626618749dd143eb2697f1cc667b4a836a0dd5a26b19"
 
   url "https://github.com/andyhuo520/MacCheck/releases/download/v#{version}/MacCheck-#{version}.dmg"
   name "MacCheck"

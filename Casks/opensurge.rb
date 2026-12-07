@@ -1,9 +1,9 @@
 cask "opensurge" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.2"
-  sha256 arm:   "e11a5d73c4ec96145b4d3e8812e24bfc259543ac1144c379279e80fd1c4d3f0c",
-         intel: "033590dcab74515deb7ac27c05265704d649568a5c62cd027cdb2955c711e252"
+  version "0.3.3"
+  sha256 arm:   "f7a2d2dd7f215dbb0e7ed7cbce3d10f0db99d5b27b7dfa441fc05e1c3d1da9d3",
+         intel: "1c6aebf737b89400d33c8eea846575535cd85579a3e76eac622850a8e9d2c0ea"
 
   url "https://github.com/YTwsy/OpenSurge-for-Mac/releases/download/v#{version}/OpenSurge-for-Mac-#{version}-#{arch}-unsigned.pkg"
   name "OpenSurge"
